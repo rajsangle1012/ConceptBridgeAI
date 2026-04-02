@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/vishakha2912/EdTech.git"
+    "url": "https://github.com/rajsangle1012/ConceptBridgeAI.git"
   },
   "bugs": {
-    "url": "https://github.com/vishakha2912/EdTech/issues"
+    "url": "https://github.com/rajsangle1012/ConceptBridgeAI/issues"
   },
-  "homepage": "https://github.com/vishakha2912/EdTech#readme",
+  "homepage": "https://github.com/rajsangle1012/ConceptBridgeAI#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.100.1",
     "axios": "^1.14.0",

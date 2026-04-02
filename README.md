@@ -45,7 +45,7 @@
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/vishakha2912/EdTech.git
+git clone https://github.com/rajsangle1012/ConceptBridgeAI.git
 cd EdTech
 ```
 
